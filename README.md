@@ -1,6 +1,6 @@
 # Din Time Zone
 
-An auto-hide clock panel for Windows. Move the mouse to the screen edge and it slides out. Move away and it hides again. For any inquiries on this App, please email me at dinvision.bc@gmail.com ![](https://github.com/user-attachments/assets/bfe4f8f7-8c61-4549-a91c-ed43d1b278ce) 
+An auto-hide clock panel for Windows. Move the mouse to the screen edge and it slides out. Move away and it hides again. For any inquiries on this App, please email me at dinvision.bc@gmail.com 
 
 <img width="1104" height="812" alt="image" src="https://github.com/user-attachments/assets/6908db53-deff-4a11-983e-4c268c92a42b" />
 
